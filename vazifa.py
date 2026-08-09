@@ -1,21 +1,21 @@
-login = "admin"
-parol = "1234"
+# login = "admin"
+# parol = "1234"
 
 
-login1 = input("loginni kiriting: ")
-if login1 != login:
-    login1 = input("login xato! qaytadan loginni kiriting: ")
+# login1 = input("loginni kiriting: ")
+# if login1 != login:
+#     login1 = input("login xato! qaytadan loginni kiriting: ")
 
 
-parol1 = input("parolni kiriting: ")
-if parol1 != parol:
-    parol1 = input("parol xato! qaytadan parolni kiriting: ")
+# parol1 = input("parolni kiriting: ")
+# if parol1 != parol:
+#     parol1 = input("parol xato! qaytadan parolni kiriting: ")
 
 
-if login1 == login and parol1 == parol:
-    print("xush kelibsiz!")
-else:
-    print("login yoki parol xato, qaytadan urinib ko'ring")
+# if login1 == login and parol1 == parol:
+#     print("xush kelibsiz!")
+# else:
+#     print("login yoki parol xato, qaytadan urinib ko'ring")
 
 
 # #2 - vazifa

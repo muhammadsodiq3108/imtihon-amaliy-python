@@ -1,0 +1,57 @@
+##6 - vazifa 
+parol = input("Parolni kiriting: ")
+
+if len(parol) < 8:
+    print("Parol juda qisqa.")
+else:
+    print("Parol qabul qilindi.")
+
+#7 - vazifa
+soni = int(input("Nechta mahsulot sotib olasiz? "))
+mahsulotlar = []
+
+for i in range(soni):
+    nom = input(f"{i+1}-mahsulot nomi: ")
+    mahsulotlar.append(nom)
+
+print("Sizning ro'yxatingiz:")
+for m in mahsulotlar:
+    print("-", m)
+
+#8 - vazifa eng kop ishlatiladigan emojilarni tekshirdim
+xabar = input("Xabaringizni kiriting: ") 
+
+emojilar = "😀😁😂🤣😊"
+soni = 0
+
+for belgi in xabar:
+    if belgi in emojilar:
+        soni += 1
+
+print("Xabardagi emojilar soni:", soni)
+#9 - vazifa 
+ismlar = []
+
+for i in range(5):
+    ism = input(f"{i+1}-ismni kiriting: ")
+    ismlar.append(ism)
+
+qidiruv = input("qidirilayotgan ismni kiriting: ")
+
+if qidiruv in ismlar:
+    print("Topildi")
+else:
+    print("Topilmadi")
+
+#10 - vazifa
+mehmonlar_soni = int(input("mehmonlar sonini kiriting: "))
+
+mehmonlar = []
+
+for i in range(mehmonlar_soni):
+    ism = input(f"{i+1}-mehmon ismini kiriting: ")
+    mehmonlar.append(ism)
+
+print("jami mehmonlar soni:", len(mehmonlar))
+print("birinchi mehmon:", mehmonlar[0])
+print("oxirgi mehmon:", mehmonlar[-1]) 
