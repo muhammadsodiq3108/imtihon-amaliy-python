@@ -26,7 +26,7 @@
 #     print("siz uchun ruxsat yoq")
 
 
-# #3 -  vazifa
+# -  vazifa
 # summa = int(input("summani kiriting: "))
 # if summa >=500000:
 #     yakuniy_narx = summa - summa * 0.10

@@ -1,57 +1,145 @@
-##6 - vazifa 
-parol = input("Parolni kiriting: ")
+# ##6 - vazifa 
+# parol = input("Parolni kiriting: ")
 
-if len(parol) < 8:
-    print("Parol juda qisqa.")
-else:
-    print("Parol qabul qilindi.")
+# if len(parol) < 8:
+#     print("Parol juda qisqa.")
+# else:
+#     print("Parol qabul qilindi.")
 
-#7 - vazifa
-soni = int(input("Nechta mahsulot sotib olasiz? "))
-mahsulotlar = []
+# #7 - vazifa
+# soni = int(input("Nechta mahsulot sotib olasiz? "))
+# mahsulotlar = []
 
-for i in range(soni):
-    nom = input(f"{i+1}-mahsulot nomi: ")
-    mahsulotlar.append(nom)
+# for i in range(soni):
+#     nom = input(f"{i+1}-mahsulot nomi: ")
+#     mahsulotlar.append(nom)
 
-print("Sizning ro'yxatingiz:")
-for m in mahsulotlar:
-    print("-", m)
+# print("Sizning ro'yxatingiz:")
+# for m in mahsulotlar:
+#     print("-", m)
 
-#8 - vazifa eng kop ishlatiladigan emojilarni tekshirdim
-xabar = input("Xabaringizni kiriting: ") 
+# #8 - vazifa eng kop ishlatiladigan emojilarni tekshirdim
+# xabar = input("Xabaringizni kiriting: ") 
 
-emojilar = "😀😁😂🤣😊"
-soni = 0
+# emojilar = "😀😁😂🤣😊"
+# soni = 0
 
-for belgi in xabar:
-    if belgi in emojilar:
-        soni += 1
+# for belgi in xabar:
+#     if belgi in emojilar:
+#         soni += 1
 
-print("Xabardagi emojilar soni:", soni)
-#9 - vazifa 
-ismlar = []
+# print("Xabardagi emojilar soni:", soni)
+# #9 - vazifa 
+# ismlar = []
 
-for i in range(5):
-    ism = input(f"{i+1}-ismni kiriting: ")
-    ismlar.append(ism)
+# for i in range(5):
+#     ism = input(f"{i+1}-ismni kiriting: ")
+#     ismlar.append(ism)
 
-qidiruv = input("qidirilayotgan ismni kiriting: ")
+# qidiruv = input("qidirilayotgan ismni kiriting: ")
 
-if qidiruv in ismlar:
-    print("Topildi")
-else:
-    print("Topilmadi")
+# if qidiruv in ismlar:
+#     print("Topildi")
+# else:
+#     print("Topilmadi")
 
-#10 - vazifa
-mehmonlar_soni = int(input("mehmonlar sonini kiriting: "))
+# #10 - vazifa
+# mehmonlar_soni = int(input("mehmonlar sonini kiriting: "))
 
-mehmonlar = []
+# mehmonlar = []
 
-for i in range(mehmonlar_soni):
-    ism = input(f"{i+1}-mehmon ismini kiriting: ")
-    mehmonlar.append(ism)
+# for i in range(mehmonlar_soni):
+#     ism = input(f"{i+1}-mehmon ismini kiriting: ")
+#     mehmonlar.append(ism)
 
-print("jami mehmonlar soni:", len(mehmonlar))
-print("birinchi mehmon:", mehmonlar[0])
-print("oxirgi mehmon:", mehmonlar[-1]) 
+# print("jami mehmonlar soni:", len(mehmonlar))
+# print("birinchi mehmon:", mehmonlar[0])
+# print("oxirgi mehmon:", mehmonlar[-1]) 
+def login_tekshir():
+    login = input("Login: ")
+    parol = input("Parol: ")
+    if login == "admin" and parol == "1234":
+        print("Xush kelibsiz!")
+    else:
+        print("Login yoki parol noto'g'ri!")
+
+
+def kino_yosh():
+    yosh = int(input("Yoshingizni kiriting: "))
+    if yosh >= 13:
+        print("Siz kinoni tomosha qila olasiz.")
+    else:
+        print("Siz uchun ruxsat yo'q.")
+
+
+def dokon_chegirma():
+    summa = float(input("Xarid summasini kiriting: "))
+    if summa >= 500000:
+        yakuniy = summa - summa * 0.1
+        print(yakuniy)
+    else:
+        print(summa)
+
+
+def telefon_quvvat():
+    foiz = float(input("Batareya foizini kiriting: "))
+    if foiz < 20:
+        print("Telefonni zaryad qiling.")
+    elif foiz <= 80:
+        print("Batareya holati yaxshi.")
+    else:
+        print("Batareya deyarli to'la.")
+
+
+def sinf_jurnali():
+    ism1 = input("1-o'quvchi: ")
+    ism2 = input("2-o'quvchi: ")
+    ism3 = input("3-o'quvchi: ")
+    ism4 = input("4-o'quvchi: ")
+    ism5 = input("5-o'quvchi: ")
+    jurnal = (ism1, ism2, ism3, ism4, ism5)
+    for ism in jurnal:
+        print(ism)
+
+
+def kuchli_parol():
+    parol = input("Parol kiriting: ")
+    if len(parol) < 8:
+        print("Parol juda qisqa.")
+    else:
+        print("Parol qabul qilindi.")
+
+
+def market_savati():
+    soni = int(input("Nechta mahsulot: "))
+    savat = []
+    for i in range(soni):
+        mahsulot = input("Mahsulot nomi: ")
+        savat.append(mahsulot)
+    print(savat)
+
+
+
+
+
+def ism_qidirish():
+    ismlar = []
+    for i in range(5):
+        ism = input("Ism kiriting: ")
+        ismlar.append(ism)
+    qidiruv = input(" ismni qidiring: ")
+    if qidiruv in ismlar:
+        print("Topildi")
+    else:
+        print("Topilmadi")
+
+
+def mehmonlar_royxati():
+    soni = int(input("Nechta mehmon: "))
+    mehmonlar = []
+    for i in range(soni):
+        ism = input("Mehmon ismi: ")
+        mehmonlar.append(ism)
+    print(len(mehmonlar))
+    print(mehmonlar[0])
+    print(mehmonlar[-1])
