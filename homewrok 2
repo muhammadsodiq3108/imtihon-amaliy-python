@@ -55,91 +55,242 @@
 # print("jami mehmonlar soni:", len(mehmonlar))
 # print("birinchi mehmon:", mehmonlar[0])
 # print("oxirgi mehmon:", mehmonlar[-1]) 
-def login_tekshir():
-    login = input("Login: ")
-    parol = input("Parol: ")
-    if login == "admin" and parol == "1234":
-        print("Xush kelibsiz!")
-    else:
-        print("Login yoki parol noto'g'ri!")
+# def login_tekshir():
+#     login = input("Login: ")
+#     parol = input("Parol: ")
+#     if login == "admin" and parol == "1234":
+#         print("Xush kelibsiz!")
+#     else:
+#         print("Login yoki parol noto'g'ri!")
 
 
-def kino_yosh():
-    yosh = int(input("Yoshingizni kiriting: "))
-    if yosh >= 13:
-        print("Siz kinoni tomosha qila olasiz.")
-    else:
-        print("Siz uchun ruxsat yo'q.")
+# def kino_yosh():
+#     yosh = int(input("Yoshingizni kiriting: "))
+#     if yosh >= 13:
+#         print("Siz kinoni tomosha qila olasiz.")
+#     else:
+#         print("Siz uchun ruxsat yo'q.")
 
 
-def dokon_chegirma():
-    summa = float(input("Xarid summasini kiriting: "))
-    if summa >= 500000:
-        yakuniy = summa - summa * 0.1
-        print(yakuniy)
-    else:
-        print(summa)
+# def dokon_chegirma():
+#     summa = float(input("Xarid summasini kiriting: "))
+#     if summa >= 500000:
+#         yakuniy = summa - summa * 0.1
+#         print(yakuniy)
+#     else:
+#         print(summa)
 
 
-def telefon_quvvat():
-    foiz = float(input("Batareya foizini kiriting: "))
-    if foiz < 20:
-        print("Telefonni zaryad qiling.")
-    elif foiz <= 80:
-        print("Batareya holati yaxshi.")
-    else:
-        print("Batareya deyarli to'la.")
+# def telefon_quvvat():
+#     foiz = float(input("Batareya foizini kiriting: "))
+#     if foiz < 20:
+#         print("Telefonni zaryad qiling.")
+#     elif foiz <= 80:
+#         print("Batareya holati yaxshi.")
+#     else:
+#         print("Batareya deyarli to'la.")
 
 
-def sinf_jurnali():
-    ism1 = input("1-o'quvchi: ")
-    ism2 = input("2-o'quvchi: ")
-    ism3 = input("3-o'quvchi: ")
-    ism4 = input("4-o'quvchi: ")
-    ism5 = input("5-o'quvchi: ")
-    jurnal = (ism1, ism2, ism3, ism4, ism5)
-    for ism in jurnal:
-        print(ism)
+# def sinf_jurnali():
+#     ism1 = input("1-o'quvchi: ")
+#     ism2 = input("2-o'quvchi: ")
+#     ism3 = input("3-o'quvchi: ")
+#     ism4 = input("4-o'quvchi: ")
+#     ism5 = input("5-o'quvchi: ")
+#     jurnal = (ism1, ism2, ism3, ism4, ism5)
+#     for ism in jurnal:
+#         print(ism)
 
 
-def kuchli_parol():
-    parol = input("Parol kiriting: ")
-    if len(parol) < 8:
-        print("Parol juda qisqa.")
-    else:
-        print("Parol qabul qilindi.")
+# def kuchli_parol():
+#     parol = input("Parol kiriting: ")
+#     if len(parol) < 8:
+#         print("Parol juda qisqa.")
+#     else:
+#         print("Parol qabul qilindi.")
 
 
-def market_savati():
-    soni = int(input("Nechta mahsulot: "))
-    savat = []
-    for i in range(soni):
-        mahsulot = input("Mahsulot nomi: ")
-        savat.append(mahsulot)
-    print(savat)
+# def market_savati():
+#     soni = int(input("Nechta mahsulot: "))
+#     savat = []
+#     for i in range(soni):
+#         mahsulot = input("Mahsulot nomi: ")
+#         savat.append(mahsulot)
+#     print(savat)
 
 
 
 
 
-def ism_qidirish():
-    ismlar = []
-    for i in range(5):
-        ism = input("Ism kiriting: ")
-        ismlar.append(ism)
-    qidiruv = input(" ismni qidiring: ")
-    if qidiruv in ismlar:
-        print("Topildi")
-    else:
-        print("Topilmadi")
+# def ism_qidirish():
+#     ismlar = []
+#     for i in range(5):
+#         ism = input("Ism kiriting: ")
+#         ismlar.append(ism)
+#     qidiruv = input(" ismni qidiring: ")
+#     if qidiruv in ismlar:
+#         print("Topildi")
+#     else:
+#         print("Topilmadi")
 
 
-def mehmonlar_royxati():
-    soni = int(input("Nechta mehmon: "))
-    mehmonlar = []
-    for i in range(soni):
-        ism = input("Mehmon ismi: ")
-        mehmonlar.append(ism)
-    print(len(mehmonlar))
-    print(mehmonlar[0])
-    print(mehmonlar[-1])
+# def mehmonlar_royxati():
+#     soni = int(input("Nechta mehmon: "))
+#     mehmonlar = []
+#     for i in range(soni):
+#         ism = input("Mehmon ismi: ")
+#         mehmonlar.append(ism)
+#     print(len(mehmonlar))
+#     print(mehmonlar[0])
+#     print(mehmonlar[-1])
+
+# todolist = []
+
+# while True:
+#     print("\n1. Vazifa qo'shish")
+#     print("2. Vazifalarni ko'rish")
+#     print("3. Vazifani o'chirish")
+#     print("4. Chiqish")
+
+#     tanlov = input("Tanlov: ")
+
+#     if tanlov == "1":
+#         vazifa = input("Vazifani kiriting: ")
+#         with open("file,txt", "a") as f:
+#             f.write(vazifa + "\n")
+#         print("Qo'shildi!")
+
+#     elif tanlov == "2":
+#         with open("file,txt","r") as file:
+#             matn = file.read()
+#             print(matn)
+
+#     #elif tanlov == "3":
+         
+
+
+
+
+
+#     elif tanlov =="4":
+#         print("dastur toxtatildi")
+#         break
+
+#     else:
+#         print("bunday tanlov yoq")
+#
+##
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+
+
+class Car:
+    def __init__(self , brand , model, yil):
+        self.brand = brand
+        self.model = model
+        self.yil = yil
+
+    def drive(self):
+        print(f"5 km yurdi" , {self.model})
+
+    def info(self):
+        print(f"brand nomi", {self.brand})     
+        print(f"mashina modeli" , {self.model}) 
+        print(f"ishlab chiqarilgan yili" , {self.yil})
+
+mashina= Car("byd", "song" , 2024)
+mashina.drive()
+mashina.info()
+
+
+class BankAccount:
+    def __init__(self, owner, balance, password):
+        self.owner = owner
+        self.balance = balance
+        self.password = password
+        self.max_urinish = 6
+        self.bloklangan = False
+
+    def parol_tekshir(self):
+       
+        if self.bloklangan:
+            print("Karta bloklangan. Karta egasiga qaytaring.")
+            return False
+
+        for i in range(self.max_urinish):
+            parol = input("Parolni kiriting: ")
+            if parol == self.password:
+                return True  
+            else:
+                qolgan = self.max_urinish - (i + 1)
+                if qolgan > 0:
+                    print(f"Noto'g'ri parol! Yana {qolgan} marta urinishingiz mumkin.")
+                else:
+                    self.bloklangan = True
+                    print("Parol xato! Karta egasiga qaytaring.")
+                    return False  
+
+    def deposit(self, amount):
+        if self.parol_tekshir():
+            self.balance += amount
+            print(f"{amount} so'm qo'shildi")
+
+    def korish(self):
+        if self.parol_tekshir():
+            print(f"Sizning hisobingiz: {self.balance}")
+
+    def withdraw(self, amount):
+        if self.parol_tekshir():
+            self.balance -= amount
+            print(f"{amount} so'm yechildi")
+            print(f"{self.balance} so'm qoldi")
+
+    def transfer(self, amount):
+        if self.parol_tekshir():
+            self.balance -= amount
+            print(f"{amount} so'm yuborildi")
+
+    def cancel(self):
+        print(f"{self.balance} so'm balansingizda qoldi")
+        print("Hisobdan chiqildi, vazifa to'xtatildi")
+
+
+def hammasi():
+    islom = BankAccount("islom", 5000, "1234")
+
+    amount = int(input("Qo'shmoqchi bo'lgan summani kiriting: "))
+    islom.deposit(amount)
+    if islom.bloklangan:
+        return  
+
+    islom.korish()
+    if islom.bloklangan:
+        return
+
+    amount = int(input("Yechmoqchi bo'lgan summani kiriting: "))
+    islom.withdraw(amount)
+    if islom.bloklangan:
+        return
+
+    amount = int(input("O'tkazmoqchi bo'lgan summani kiriting: "))
+    islom.transfer(amount)
+    if islom.bloklangan:
+        return
+
+    islom.cancel()
+
+
+hammasi()
+
