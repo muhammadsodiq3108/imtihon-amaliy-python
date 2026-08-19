@@ -196,101 +196,101 @@
 #
 
 
-class Car:
-    def __init__(self , brand , model, yil):
-        self.brand = brand
-        self.model = model
-        self.yil = yil
+# class Car:
+#     def __init__(self , brand , model, yil):
+#         self.brand = brand
+#         self.model = model
+#         self.yil = yil
 
-    def drive(self):
-        print(f"5 km yurdi" , {self.model})
+#     def drive(self):
+#         print(f"5 km yurdi" , {self.model})
 
-    def info(self):
-        print(f"brand nomi", {self.brand})     
-        print(f"mashina modeli" , {self.model}) 
-        print(f"ishlab chiqarilgan yili" , {self.yil})
+#     def info(self):
+#         print(f"brand nomi", {self.brand})     
+#         print(f"mashina modeli" , {self.model}) 
+#         print(f"ishlab chiqarilgan yili" , {self.yil})
 
-mashina= Car("byd", "song" , 2024)
-mashina.drive()
-mashina.info()
+# mashina= Car("byd", "song" , 2024)
+# mashina.drive()
+# mashina.info()
 
 
-class BankAccount:
-    def __init__(self, owner, balance, password):
-        self.owner = owner
-        self.balance = balance
-        self.password = password
-        self.max_urinish = 6
-        self.bloklangan = False
+# class BankAccount:
+#     def __init__(self, owner, balance, password):
+#         self.owner = owner
+#         self.balance = balance
+#         self.password = password
+#         self.max_urinish = 6
+#         self.bloklangan = False
 
-    def parol_tekshir(self):
+#     def parol_tekshir(self):
        
-        if self.bloklangan:
-            print("Karta bloklangan. Karta egasiga qaytaring.")
-            return False
+#         if self.bloklangan:
+#             print("Karta bloklangan. Karta egasiga qaytaring.")
+#             return False
 
-        for i in range(self.max_urinish):
-            parol = input("Parolni kiriting: ")
-            if parol == self.password:
-                return True  
-            else:
-                qolgan = self.max_urinish - (i + 1)
-                if qolgan > 0:
-                    print(f"Noto'g'ri parol! Yana {qolgan} marta urinishingiz mumkin.")
-                else:
-                    self.bloklangan = True
-                    print("Parol xato! Karta egasiga qaytaring.")
-                    return False  
+#         for i in range(self.max_urinish):
+#             parol = input("Parolni kiriting: ")
+#             if parol == self.password:
+#                 return True  
+#             else:
+#                 qolgan = self.max_urinish - (i + 1)
+#                 if qolgan > 0:
+#                     print(f"Noto'g'ri parol! Yana {qolgan} marta urinishingiz mumkin.")
+#                 else:
+#                     self.bloklangan = True
+#                     print("Parol xato! Karta egasiga qaytaring.")
+#                     return False  
 
-    def deposit(self, amount):
-        if self.parol_tekshir():
-            self.balance += amount
-            print(f"{amount} so'm qo'shildi")
+#     def deposit(self, amount):
+#         if self.parol_tekshir():
+#             self.balance += amount
+#             print(f"{amount} so'm qo'shildi")
 
-    def korish(self):
-        if self.parol_tekshir():
-            print(f"Sizning hisobingiz: {self.balance}")
+#     def korish(self):
+#         if self.parol_tekshir():
+#             print(f"Sizning hisobingiz: {self.balance}")
 
-    def withdraw(self, amount):
-        if self.parol_tekshir():
-            self.balance -= amount
-            print(f"{amount} so'm yechildi")
-            print(f"{self.balance} so'm qoldi")
+#     def withdraw(self, amount):
+#         if self.parol_tekshir():
+#             self.balance -= amount
+#             print(f"{amount} so'm yechildi")
+#             print(f"{self.balance} so'm qoldi")
 
-    def transfer(self, amount):
-        if self.parol_tekshir():
-            self.balance -= amount
-            print(f"{amount} so'm yuborildi")
+#     def transfer(self, amount):
+#         if self.parol_tekshir():
+#             self.balance -= amount
+#             print(f"{amount} so'm yuborildi")
 
-    def cancel(self):
-        print(f"{self.balance} so'm balansingizda qoldi")
-        print("Hisobdan chiqildi, vazifa to'xtatildi")
-
-
-def hammasi():
-    islom = BankAccount("islom", 5000, "1234")
-
-    amount = int(input("Qo'shmoqchi bo'lgan summani kiriting: "))
-    islom.deposit(amount)
-    if islom.bloklangan:
-        return  
-
-    islom.korish()
-    if islom.bloklangan:
-        return
-
-    amount = int(input("Yechmoqchi bo'lgan summani kiriting: "))
-    islom.withdraw(amount)
-    if islom.bloklangan:
-        return
-
-    amount = int(input("O'tkazmoqchi bo'lgan summani kiriting: "))
-    islom.transfer(amount)
-    if islom.bloklangan:
-        return
-
-    islom.cancel()
+#     def cancel(self):
+#         print(f"{self.balance} so'm balansingizda qoldi")
+#         print("Hisobdan chiqildi, vazifa to'xtatildi")
 
 
-hammasi()
+# def hammasi():
+#     islom = BankAccount("islom", 5000, "1234")
+
+#     amount = int(input("Qo'shmoqchi bo'lgan summani kiriting: "))
+#     islom.deposit(amount)
+#     if islom.bloklangan:
+#         return  
+
+#     islom.korish()
+#     if islom.bloklangan:
+#         return
+
+#     amount = int(input("Yechmoqchi bo'lgan summani kiriting: "))
+#     islom.withdraw(amount)
+#     if islom.bloklangan:
+#         return
+
+#     amount = int(input("O'tkazmoqchi bo'lgan summani kiriting: "))
+#     islom.transfer(amount)
+#     if islom.bloklangan:
+#         return
+
+#     islom.cancel()
+
+
+# hammasi()
 
