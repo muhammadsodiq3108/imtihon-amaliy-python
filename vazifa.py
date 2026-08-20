@@ -59,3 +59,50 @@ mening_buyurtmam.taom_qoshish("Somsa", 8000)                           #
 mening_buyurtmam.taom_qoshish("fanta", 14000)                             # 
 
 mening_buyurtmam.yetkazib_berish_hisobla()                              # shu buyurtma uchun yetkazib berish va jami to'lovni hisoblab, ekranga chiqarib beradi
+
+
+
+
+
+kvadrat = lambda  x:  x**2
+print(kvadrat (2))
+
+
+a = 15
+b = 23 
+taqqosla = lambda a , b : a if a > b else b         #   → "katta" degan o'zgaruvchiga lambda funksiyani yozib qo'yamiz,
+print(taqqosla(a,b))                                                   #u a va b degan ikkita parametrni oladi VA agar a, b dan katta bo'lsa — a ni qaytaradi,
+                                                    #  aks holda (a b dan katta bo'lmasa) — b ni qaytaradi      
+                      
+
+sonlar = [2, 4, 6, 8, 10]
+
+kopaytir = list(map(lambda x: x*3, sonlar))
+print(kopaytir)
+
+
+ismlar = [ "sodiq" , "islom" , "bobur" , "abdulloh" , "ali"]                              
+                                                                                        
+names =list(map(lambda ism : ism.upper(), ismlar))                                                                                 
+print(names)                                                                                        
+                                                                                        
+
+                                                                                       
+                                                                                            
+
+mahsulotlar = [
+("Laptop", 800),
+("Phone", 500),
+("Mouse", 25),
+("Keyboard", 70),
+("Monitor", 300)
+] 
+
+osish_tartibi = sorted(mahsulotlar, key=lambda x: x[1])
+print(osish_tartibi)
+
+kamayishi= sorted(mahsulotlar, key =lambda x :x[1] , reverse=True)
+print(kamayishi)
+
+saralash = list(filter(lambda x: x[1] > 100 , mahsulotlar))
+print(saralash)
